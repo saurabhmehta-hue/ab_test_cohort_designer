@@ -14,6 +14,7 @@ packaging==26.2
 pandas==2.3.3
 patsy==1.0.2
 pydantic==2.13.4
+pydantic-settings==2.11.0
 pydantic_core==2.46.4
 python-dateutil==2.9.0.post0
 python-dotenv==1.2.1
